@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>অনলাইন ইনকামের ফ্রি কোর্স করুন - আপনার সফলতার গাইড</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Hind Siliguri', 'SolaimanLipi', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9)), url('https://images.unsplash.com/photo-1585829365295-ab7cd400c167?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: var(--secondary);
+        }
+        
+        .news-card, .course-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .news-card:hover, .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .ad-banner {
+            background: linear-gradient(45deg, #ff7e5f, #feb47b);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            transition: all 0.3s;
+        }
+        
+        .ad-banner:hover {
+            transform: scale(1.02);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .ad-banner h4 {
+            margin-bottom: 15px;
+        }
+        
+        .btn-ad {
+            background: white;
+            color: #ff7e5f;
+            font-weight: bold;
+            padding: 10px 25px;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+        
+        .btn-ad:hover {
+            background: var(--dark);
+            color: white;
+        }
+        
+        .ad-sidebar {
+            background: linear-gradient(45deg, #3498db, #2ecc71);
+            color: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary);
+        }
+        
+        .breaking-news {
+            background: var(--accent);
+            color: white;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+        
+        .ad-label {
+            background: var(--accent);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .special-offer {
+            background: linear-gradient(45deg, #ff0084, #33001b);
+            color: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(255, 0, 132, 0.3);
+        }
+        
+        .special-offer h3 {
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .special-offer p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        
+        .btn-special {
+            background: #ffeb3b;
+            color: #d50000;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .btn-special:hover {
+            background: #d50000;
+            color: #ffeb3b;
+            transform: scale(1.05);
+        }
+        
+        .offer-badge {
+            background: #ffeb3b;
+            color: #d50000;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- নেভিগেশন বার -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-globe"></i> বাংলা নিউজ ও ইনকাম
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#news">নিউজ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">কোর্স</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#youtube">YouTube</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#facebook">ফেসবুক</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">যোগাযোগ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ব্রেকিং নিউজ -->
+    <div class="breaking-news">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2 text-center">
+                    <span class="badge bg-light text-dark">ব্রেকিং</span>
+                </div>
+                <div class="col-md-10">
+                    <marquee>
+                        🎉 বিশেষ অফার! আজই ক্লিক করুন এবং ৬টি লাভজনক আয়ের সুযোগ একসাথে পান। মাসে ১ লক্ষ টাকা以上 আয়ের গ্যারান্টি! বিস্তারিত জানতে এখনই ক্লিক করুন।
+                    </marquee>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- হিরো সেকশন -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold">আপনার অনলাইন সফলতার যাত্রা শুরু হোক এখানে</h1>
+            <p class="lead mb-4">সর্বশেষ খবর, অনলাইন ইনকামের উপায় এবং ডিজিটাল স্কিল ডেভেলপমেন্টের সম্পূর্ণ গাইড</p>
+            <button class="btn btn-primary btn-lg" onclick="openAllLinks()">সকল অফার একসাথে দেখুন</button>
+        </div>
+    </section>
+
+    <!-- বিশেষ অফার - সকল লিংক একসাথে -->
+    <div class="container">
+        <div class="special-offer">
+            <span class="offer-badge">এক্সক্লুসিভ অফার</span>
+            <h3>🚀 ৬টি লাভজনক আয়ের সুযোগ একসাথে!</h3>
+            <p>এক ক্লিকেই পেয়ে যান ৬টি আলাদা আলাদা হাই-ইনকাম অফার। প্রতিটি অফার থেকে মাসে ২০,০০০+ টাকা আয়ের সম্ভাবনা!</p>
+            <button class="btn btn-special" onclick="openAllLinks()">
+                <i class="fas fa-bolt"></i> সকল অফার একসাথে ওপেন করুন
+            </button>
+            <p class="mt-2">এক ক্লিকেই ৬টি ট্যাবে ৬টি বিশেষ অফার!</p>
+        </div>
+    </div>
+
+    <!-- মেইন কন্টেন্ট -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- বাম কলাম -->
+            <div class="col-lg-8">
+                <!-- বিজ্ঞাপন ১ -->
+                <div class="ad-banner">
+                    <span class="ad-label">হট অফার</span>
+                    <h4>🔥 ফ্রিল্যান্সিংয়ে সাফল্য প্যাকেজ</h4>
+                    <p>Upwork, Fiverr এ সফল হওয়ার সম্পূর্ণ গাইড। প্রথম মাসেই ৫০,০০০+ টাকা আয়ের গ্যারান্টি!</p>
+                    <a href="https://www.revenuecpmgate.com/kctkrwrvs?key=38b6cb089b1a0213c7c7c2168805a668" class="btn btn-ad" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                </div>
+
+                <!-- নিউজ সেকশন -->
+                <section id="news" class="my-5">
+                    <h2 class="section-title">সর্বশেষ সংবাদ</h2>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card news-card">
+                                <img src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="নিউজ ইমেজ">
+                                <div class="card-body">
+                                    <span class="badge bg-danger">গুরুত্বপূর্ণ</span>
+                                    <h5 class="card-title">ফ্রিল্যান্সিংয়ে বাংলাদেশের সাফল্য</h5>
+                                    <p class="card-text">বাংলাদেশ এখন বিশ্বের দ্বিতীয় বৃহত্তম ফ্রিল্যান্সিং দেশ। জানুন কীভাবে শুরু করবেন...</p>
+                                    <a href="https://otieu.com/4/9827431" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card news-card">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="নিউজ ইমেজ">
+                                <div class="card-body">
+                                    <h5 class="card-title">YouTube থেকে আয় বাড়ানোর উপায়</h5>
+                                    <p class="card-text">সফল YouTube ক্রিয়েটররা কীভাবে প্রতি মাসে লাখ লাখ টাকা আয় করছেন?</p>
+                                    <a href="https://otieu.com/4/9827435" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card news-card">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="নিউজ ইমেজ">
+                                <div class="card-body">
+                                    <h5 class="card-title">ডিজিটাল মার্কেটিংয়ে ক্যারিয়ার</h5>
+                                    <p class="card-text">ডিজিটাল মার্কেটিং দক্ষতা দিয়ে কীভাবে উচ্চ আয়ের চাকরি পাবেন?</p>
+                                    <a href="https://otieu.com/4/9831689" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card news-card">
+                                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="নিউজ ইমেজ">
+                                <div class="card-body">
+                                    <span class="badge bg-success">নতুন</span>
+                                    <h5 class="card-title">অনলাইন বিজনেস আইডিয়া ২০২৩</h5>
+                                    <p class="card-text">কম বিনিয়োগে শুরু করতে পারেন এমন ১০টি লাভজনক অনলাইন বিজনেস...</p>
+                                    <a href="https://otieu.com/4/9830145" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- বিজ্ঞাপন ২ -->
+                <div class="ad-banner">
+                    <span class="ad-label">সীমিত সময় অফার</span>
+                    <h4>💸 ফেসবুক মার্কেটিং মাস্টারক্লাস</h4>
+                    <p>ফেসবুক দিয়ে বিজনেস প্রমোট করে আয় করুন মাসে ১ লাখ টাকা以上। সম্পূর্ণ ফ্রি ট্রেনিং সহ!</p>
+                    <a href="https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b" class="btn btn-ad" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                </div>
+
+                <!-- কোর্স সেকশন -->
+                <section id="courses" class="my-5">
+                    <h2 class="section-title">অনলাইন ইনকাম কোর্স</h2>
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card course-card h-100">
+                                <div class="card-body">
+                                    <span class="badge bg-warning text-dark">বেস্টসেলার</span>
+                                    <h5 class="card-title">ফ্রিল্যান্সিং মাস্টারক্লাস</h5>
+                                    <p class="card-text">Upwork, Fiverr এ সফল হওয়ার সম্পূর্ণ গাইডলাইন</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-check text-success"></i> প্রোফাইল তৈরি</li>
+                                        <li><i class="fas fa-check text-success"></i> বিডিং স্ট্রাটেজি</li>
+                                        <li><i class="fas fa-check text-success"></i> ক্লায়েন্ট ম্যানেজমেন্ট</li>
+                                    </ul>
+                                    <a href="https://www.revenuecpmgate.com/kctkrwrvs?key=38b6cb089b1a0213c7c7c2168805a668" class="btn btn-primary w-100" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card course-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">YouTube সাফল্যের গাইড</h5>
+                                    <p class="card-text">কীভাবে ভিডিও তৈরি করে YouTube থেকে আয় করবেন</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-check text-success"></i> কন্টেন্ট প্ল্যানিং</li>
+                                        <li><i class="fas fa-check text-success"></i> ভিডিও এডিটিং</li>
+                                        <li><i class="fas fa-check text-success"></i> মনিটাইজেশন</li>
+                                    </ul>
+                                    <a href="https://otieu.com/4/9827435" class="btn btn-primary w-100" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card course-card h-100">
+                                <div class="card-body">
+                                    <span class="badge bg-info">নতুন</span>
+                                    <h5 class="card-title">ফেসবুক মার্কেটিং</h5>
+                                    <p class="card-text">ফেসবুক দিয়ে প্রোডাক্ট সেল ও বিজনেস প্রমোট</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-check text-success"></i> এডস ম্যানেজমেন্ট</li>
+                                        <li><i class="fas fa-check text-success"></i> অডিয়েন্স টার্গেটিং</li>
+                                        <li><i class="fas fa-check text-success"></i> কন্টেন্ট ক্রিয়েশন</li>
+                                    </ul>
+                                    <a href="https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b" class="btn btn-primary w-100" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ইউটিউব সেকশন -->
+                <section id="youtube" class="my-5">
+                    <h2 class="section-title">YouTube টিউটোরিয়াল</h2>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/6S9s6Ue7-4o" title="YouTube video" allowfullscreen></iframe>
+                            </div>
+                            <h5 class="mt-2">ফ্রিল্যান্সিং শুরু কিভাবে করবেন</h5>
+                            <a href="https://otieu.com/4/9827431" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/m3OjWNFREJo" title="YouTube video" allowfullscreen></iframe>
+                            </div>
+                            <h5 class="mt-2">YouTube চ্যানেল থেকে আয়</h5>
+                            <a href="https://otieu.com/4/9827435" class="btn btn-sm btn-primary" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ডান সাইডবার -->
+            <div class="col-lg-4">
+                <!-- সাইডবার বিজ্ঞাপন ১ -->
+                <div class="ad-sidebar">
+                    <span class="ad-label">বিজ্ঞাপন</span>
+                    <h5>🚀 ফ্রিল্যান্সিং সাফল্য</h5>
+                    <p>প্রথম মাসেই ৫০,০০০+ টাকা আয়ের গ্যারান্টি!</p>
+                    <a href="https://www.revenuecpmgate.com/kctkrwrvs?key=38b6cb089b1a0213c7c7c2168805a668" class="btn btn-light btn-sm" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                </div>
+
+                <!-- জনপ্রিয় নিউজ -->
+                <div class="card mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">জনপ্রিয় সংবাদ</h5>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="https://otieu.com/4/9827431" class="list-group-item list-group-item-action" target="_blank">ফেসবুক থেকে আয়ের ৫টি উপায়</a>
+                        <a href="https://otieu.com/4/9827435" class="list-group-item list-group-item-action" target="_blank">২০২৩ সালে কোন স্কিলের চাহিদা বেশি</a>
+                        <a href="https://otieu.com/4/9831689" class="list-group-item list-group-item-action" target="_blank">অনলাইন কোর্স করে আয়</a>
+                        <a href="https://otieu.com/4/9830145" class="list-group-item list-group-item-action" target="_blank">ব্লগিং করে মাসে ১ লাখ টাকা আয়</a>
+                        <a href="https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b" class="list-group-item list-group-item-action" target="_blank">এফিলিয়েট মার্কেটিং গাইড</a>
+                    </div>
+                </div>
+
+                <!-- ফেসবুক সেকশন -->
+                <section id="facebook" class="mb-4">
+                    <div class="card">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0"><i class="fab fa-facebook"></i> ফেসবুক আপডেট</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>আমাদের ফেসবুক পেজে যুক্ত হন এবং দৈনিক আপডেট পান:</p>
+                            <a href="https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b" class="btn btn-primary btn-sm w-100 mb-2" target="_blank">
+                                <i class="fab fa-facebook"></i> ফেসবুক মার্কেটিং শিখুন
+                            </a>
+                            <button class="btn btn-success btn-sm w-100" onclick="openAllLinks()">
+                                <i class="fas fa-bolt"></i> সকল অফার পান
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- সাইডবার বিজ্ঞাপন ২ -->
+                <div class="ad-sidebar">
+                    <span class="ad-label">বিশেষ অফার</span>
+                    <h5>💰 YouTube মনিটাইজেশন</h5>
+                    <p>সার্টিফিকেট সহ সম্পূর্ণ ফ্রি ট্রেনিং!</p>
+                    <a href="https://otieu.com/4/9827435" class="btn btn-light btn-sm" target="_blank">বিস্তারিত জানতে ক্লিক করুন</a>
+                </div>
+
+                <!-- নিউজলেটার -->
+                <div class="card">
+                    <div class="card-header bg-warning">
+                        <h5 class="mb-0">নিউজলেটার সাবস্ক্রাইব</h5>
+                    </div>
+                    <div class="card-body">
+                        <p>নিয়মিত আপডেট ও টিপস পেতে ইমেইল দিন</p>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="আপনার ইমেইল">
+                        </div>
+                        <button class="btn btn-warning w-100" onclick="openAllLinks()">সাবস্ক্রাইব ও সকল অফার পান</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ফুটার -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>বাংলা নিউজ ও ইনকাম</h5>
+                    <p>আপনার অনলাইন সফলতার যাত্রার সঙ্গী। সর্বশেষ খবর, অনলাইন ইনকামের উপায় এবং ডিজিটাল স্কিল ডেভেলপমেন্টের সম্পূর্ণ গাইড।</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>লিংক</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light">হোম</a></li>
+                        <li><a href="#news" class="text-light">নিউজ</a></li>
+                        <li><a href="#courses" class="text-light">কোর্স</a></li>
+                        <li><a href="#youtube" class="text-light">YouTube</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>ক্যাটেগরি</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.revenuecpmgate.com/kctkrwrvs?key=38b6cb089b1a0213c7c7c2168805a668" class="text-light" target="_blank">ফ্রিল্যান্সিং</a></li>
+                        <li><a href="https://otieu.com/4/9827435" class="text-light" target="_blank">YouTube মার্কেটিং</a></li>
+                        <li><a href="https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b" class="text-light" target="_blank">ফেসবুক মার্কেটিং</a></li>
+                        <li><a href="https://otieu.com/4/9830145" class="text-light" target="_blank">ব্লগিং</a></li>
+                    </ul>
+                </div>
+                <div id="contact" class="col-md-3 mb-4">
+                    <h5>যোগাযোগ</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-envelope"></i> ri2405789@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +8801859600382</li>
+                        <li><i class="fas fa-map-marker-alt"></i> খুলনা , বাংলাদেশ</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p>কপিরাইট © ২০২৫ বাংলা নিউজ ও ইনকাম। সকল স্বত্ব সংরক্ষিত।</p>
+                <button class="btn btn-outline-light btn-sm" onclick="openAllLinks()">
+                    <i class="fas fa-bolt"></i> সকল বিশেষ অফার দেখুন
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // সকল লিংক একসাথে ওপেন করার ফাংশন
+        function openAllLinks() {
+            // আপনার দেওয়া ৬টি লিংক
+            const links = [
+                'https://www.revenuecpmgate.com/kctkrwrvs?key=38b6cb089b1a0213c7c7c2168805a668',
+                'https://www.revenuecpmgate.com/xs5q7f02uw?key=6391540d03c49b104b46ba7d2c96110b',
+                'https://otieu.com/4/9827431',
+                'https://otieu.com/4/9827435',
+                'https://otieu.com/4/9831689',
+                'https://otieu.com/4/9830145'
+            ];
+            
+            // প্রতিটি লিংক নতুন ট্যাবে ওপেন করুন
+            links.forEach(link => {
+                window.open(link, '_blank');
+            });
+            
+            // ব্যবহারকারীকে ধন্যবাদ বার্তা দেখান
+            alert('🎉 ৬টি বিশেষ অফার আলাদা ট্যাবে ওপেন হয়েছে! প্রতিটি অফার চেক করুন এবং আপনার পছন্দেরটি বেছে নিন।');
+        }
+        
+        // পেজ লোড হওয়ার পর একটি স্বাগত বার্তা দেখান
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                if(confirm('🎁 বিশেষ অফার! আপনি কি ৬টি লাভজনক আয়ের সুযোগ একসাথে দেখতে চান?')) {
+                    openAllLinks();
+                }
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
